@@ -1,0 +1,1 @@
+In all the classrooms at Loyola High School, there is a circuit board that controls the lights in the room, the projector, the blinds, the screen, and the audio, each built into separate buttons. Sometimes it gets confusing trying to figure our whether the audio is on or off. Our idea at Visionz Inc., is too bring all these settings into one simple button we call "cinema mode".  
